@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Main Part</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./style/styles.css" />
+
+    <!-- daisy ui cdn -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- font awesome cdn -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body
+    class="max-w-[450px] bg-[rgba(244,245,247,1)] mx-auto border-1 border-gray-100 mb-[100px]"
+  >
+    <nav
+      class="w-[450px] h-[84px] bg-white mt-[44px] border-b-2 border-gray-300 flex justify-between items-center"
+    >
+      <div class="left flex justify-center items-center ml-[20px]">
+        <div class="left">
+          <img src="./assets/Group.png" alt="" class="h-[48px] w-[50.5px]" />
+        </div>
+        <div class="right">
+          <h1 class="text-[rgba(8,8,8,0.9)] outfit text-[18px] font-bold">
+            $ <span id="available-balance">45000</span>
+          </h1>
+          <p class="text-[rgba(8,8,8,0.5)] outfit text-[14px] font-normal">
+            Available Balance
+          </p>
+        </div>
+      </div>
+      <div class="right mr-[20px]">
+        <button class="btn">
+          <i
+            class="fa-solid fa-right-from-bracket rotate-180 text-[#666768]"
+          ></i>
+          <span class="text-[rgba(8,8,8,0.5)] outfit text-[14px] font-normal"
+            >Log Out</span
+          >
+        </button>
+      </div>
+    </nav>
+
+    <section
+      class="welcome max-w-[450px] bg-[rgba(255,255,255,1)] mx-auto p-7 rounded-b-[24px]"
+    >
+      <div class="left">
+        <h1 class="text-[rgba(8,8,8,1)] outfit text-[24px] font-bold">
+          🔥 Welcome to Payooo!
+        </h1>
+        <p
+          class="text-[rgba(8,8,8,0.5)] outfit text-[16px] font-normal mt-[12px] mb-[24px]"
+        >
+          Enjoy easy and convenient financial services with us. <br />
+          Cashout charge is low and
+        </p>
+      </div>
+      <div class="right grid grid-cols-3 gap-3 hover:cursor-pointer">
+        <div
+          class="border-1 border-[rgba(8,8,8,0.7)] rounded-[12px] bg-[rgba(8,116,242,0.05)] py-5 px-[10px]"
+          id="add-money-card"
+        >
+          <img src="./assets/wallet1.png" alt="" class="mx-auto" />
+          <p
+            class="outfit font-normal text-[14px] text-center text-[rgba(8,8,8,0.7)]"
+          >
+            Add Money
+          </p>
+        </div>
+
+        <div
+          class="border-1 border-[rgba(8,8,8,0.7)] rounded-[12px] bg-[rgba(8,116,242,0.05)] py-5 px-[10px]"
+          id="cash-out-card"
+        >
+          <img src="./assets/send1.png" alt="" class="mx-auto" />
+          <p
+            class="outfit font-normal text-[14px] text-center text-[rgba(8,8,8,0.7)]"
+          >
+            Cashout
+          </p>
+        </div>
+
+        <div
+          class="border-1 border-[rgba(8,8,8,0.7)] rounded-[12px] bg-[rgba(8,116,242,0.05)] py-5 px-[10px]"
+        >
+          <img src="./assets/money1.png" alt="" class="mx-auto" />
+          <p
+            class="outfit font-normal text-[14px] text-center text-[rgba(8,8,8,0.7)]"
+          >
+            Transfer Money
+          </p>
+        </div>
+
+        <div
+          class="border-1 border-[rgba(8,8,8,0.7)] rounded-[12px] bg-[rgba(8,116,242,0.05)] py-5 px-[10px]"
+        >
+          <img src="./assets/bonus1.png" alt="" class="mx-auto" />
+          <p
+            class="outfit font-normal text-[14px] text-center text-[rgba(8,8,8,0.7)]"
+          >
+            Get Bonus
+          </p>
+        </div>
+
+        <div
+          class="border-1 border-[rgba(8,8,8,0.7)] rounded-[12px] bg-[rgba(8,116,242,0.05)] py-5 px-[10px]"
+        >
+          <img src="./assets/purse1.png" alt="" class="mx-auto" />
+          <p
+            class="outfit font-normal text-[14px] text-center text-[rgba(8,8,8,0.7)]"
+          >
+            Pay Bill
+          </p>
+        </div>
+
+        <div
+          class="border-1 border-[rgba(8,8,8,0.7)] rounded-[12px] bg-[rgba(8,116,242,0.05)] py-5 px-[10px]"
+        >
+          <img src="./assets/transaction1.png" alt="" class="mx-auto" />
+          <p
+            class="outfit font-normal text-[14px] text-center text-[rgba(8,8,8,0.7)]"
+          >
+            Transactions
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Add-Money section start here -->
+
+    <div id="add-money-form">
+      <h1
+        class="text-[rgba(8,8,8,0.9)] outfit font-semibold text-[18px] mt-[31px] mb-[16px] ml-[24px]"
+      >
+        Add Money
+      </h1>
+
+      <section
+        class="login w-[402px] bg-[rgba(255,255,255,1)] rounded-[24px] p-[32px] flex flex-col gap-[16px] mx-auto mb-[100px]"
+      >
+        <fieldset class="fieldset">
+          <legend
+            class="fieldset-legend text-[rgba(8,8,8,1)] font-medium text-[16px] outfit"
+          >
+            Select A Bank
+          </legend>
+          <select
+            class="select rounded-[32px] text-[rgba(8,8,8,1)] bg-[rgba(244,245,247,1)] outfit font-light opacity-70"
+          >
+            <option>Select Bank</option>
+            <option>AB Bank</option>
+            <option>Islamic Bank</option>
+            <option>IFIC Bank</option>
+          </select>
+        </fieldset>
+
+        <h1 class="text-[rgba(8,8,8,1)] font-medium text-[16px] outfit">
+          Bank Account Number
+        </h1>
+        <input
+          type="text"
+          placeholder="Enter 11 digit account number"
+          class="input rounded-[32px] text-[rgba(8,8,8,1)] bg-[rgba(244,245,247,1)] outfit"
+          id="mobile-number"
+        />
+
+        <h1 class="text-[rgba(8,8,8,1)] font-medium text-[16px] outfit">
+          Amount to Add
+        </h1>
+        <input
+          type="text"
+          placeholder="Add Amount to withdraw"
+          class="input rounded-[32px] text-[rgba(8,8,8,1)] bg-[rgba(244,245,247,1)] outfit"
+          id="add-money"
+        />
+        <h1 class="text-[rgba(8,8,8,1)] font-medium text-[16px] outfit">
+          Pin Number
+        </h1>
+        <input
+          type="text"
+          placeholder="Enter 4 digit pin number"
+          class="input rounded-[32px] text-[rgba(8,8,8,1)] bg-[rgba(244,245,247,1)] outfit"
+          id="pin-number"
+        />
+
+        <button
+          class="btn text-[rgba(255,255,255,1)] outfit text-[20px] font-semibold text-center rounded-[32px] bg-[rgba(8,116,242,1)] py-[25px] px-[26px]"
+          id="add-money-btn"
+        >
+          Add Money
+        </button>
+      </section>
+    </div>
+
+    <!-- Cashout Section start here  -->
+
+    <div id="Cash-out-form" style="display: none">
+      <h1
+        class="text-[rgba(8,8,8,0.9)] outfit font-semibold text-[18px] mt-[31px] mb-[16px] ml-[24px]"
+      >
+        Cash Out
+      </h1>
+
+      <section
+        class="login w-[402px] bg-[rgba(255,255,255,1)] rounded-[24px] p-[32px] flex flex-col gap-[16px] mx-auto mb-[100px]"
+      >
+        <h1 class="text-[rgba(8,8,8,1)] font-medium text-[16px] outfit">
+          Agent Number
+        </h1>
+        <input
+          type="text"
+          placeholder="Enter 11 digit number"
+          class="input rounded-[32px] text-[rgba(8,8,8,1)] bg-[rgba(244,245,247,1)] outfit"
+          id="agent-number"
+        />
+
+        <h1 class="text-[rgba(8,8,8,1)] font-medium text-[16px] outfit">
+          Amount
+        </h1>
+        <input
+          type="text"
+          placeholder="Enter amount to withdraw"
+          class="input rounded-[32px] text-[rgba(8,8,8,1)] bg-[rgba(244,245,247,1)] outfit"
+          id="cash-out-money"
+        />
+        <h1 class="text-[rgba(8,8,8,1)] font-medium text-[16px] outfit">
+          Pin Number
+        </h1>
+        <input
+          type="text"
+          placeholder="Enter 4 digit pin number"
+          class="input rounded-[32px] text-[rgba(8,8,8,1)] bg-[rgba(244,245,247,1)] outfit"
+          id="pin-number-cash-out"
+        />
+
+        <button
+          class="btn text-[rgba(255,255,255,1)] outfit text-[20px] font-semibold text-center rounded-[32px] bg-[rgba(8,116,242,1)] py-[25px] px-[26px]"
+          id="cash-out-btn"
+        >
+          Withdraw Money
+        </button>
+      </section>
+    </div>
+
+    <script src="./main.js"></script>
+  </body>
+</html>

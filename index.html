@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Payoo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./style/styles.css" />
+
+    <!-- daisy ui cdn -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body
+    class="bg-[rgba(244,245,247,1)] flex justify-center items-center h-[100vh] flex-col"
+  >
+
+  <section class="img-section w-[316px] h-[133px]  bg-[url(./assets/bg.png)] bg-cover flex justify-center items-center">
+     <img src="./assets/Group.png" alt="">
+
+
+  </section>
+ 
+
+    <section
+      class="login  w-[402px] h-[317px] bg-[rgba(255,255,255,1)] rounded-[24px] p-[32px] flex flex-col gap-[16px]"
+    >
+      <h1 class="text-[rgba(8,8,8,1)] font-medium text-[16px] outfit">
+        Mobile Number
+      </h1>
+      <input
+        type="text"
+        placeholder="Enter your number"
+        class="input rounded-[32px] text-[rgba(8,8,8,1)] bg-[rgba(244,245,247,1)] outfit" id="mobile-number"
+      />
+
+      <h1 class="text-[rgba(8,8,8,1)] font-medium text-[16px] outfit">
+        4 Digit Pin
+      </h1>
+      <input
+        type="text"
+        placeholder="Enter 4 Digit pin"
+        class="input rounded-[32px] text-[rgba(8,8,8,1)] bg-[rgba(244,245,247,1)] outfit" id="pin-number"
+      />
+
+      <button
+        class="btn text-[rgba(255,255,255,1)] outfit text-[20px] font-semibold text-center rounded-[32px] bg-[rgba(8,116,242,1)] py-[14px] px-[20px]" id="log-in"
+      >
+        Login
+      </button>
+    </section>
+
+
+    <script src="./script.js"></script>
+  </body>
+</html>
